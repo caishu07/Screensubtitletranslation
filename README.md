@@ -10,3 +10,4 @@ Built-in Mode: A completely foolproof approach. Simply select the default built-
 Local Service Mode: Use LM Studio to load the model, enter the address into the API URL field, and click "Refresh Models" to select your model.
 Online Service Mode: Just enter the API URL and API key to get started.
 modle文件加内可以自由添加任意模型，ocr模式之外还有直接截图翻译模式，需添加视觉模型，本人推荐qwen3 vl 8b q4，大约6g显存占用，翻译效果极佳。
+本人几乎纯外行，本软件使用gpt编辑最初框架，使用dsh结合框架+开源项目PaddleOCR生成最终可用主体，再用qwen4.0max进行功能打磨最终完善，笔记本3070显卡看视频实测，使用hymt2.01.8b模型可以几乎无延迟紧跟字幕翻译,针对可以窗口化运行的galgame或有字幕的老rpg游戏也可以做到无延迟翻译。
